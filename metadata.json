@@ -1,0 +1,6 @@
+{
+  "name": "Sukhi Journal",
+  "description": "An editorial blog and personal journal powered by Firebase Firestore for publishing stories, essays, travel notes, and reader discussions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
